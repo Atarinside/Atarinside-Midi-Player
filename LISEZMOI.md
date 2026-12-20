@@ -319,7 +319,7 @@ dans la section de la machine, dans `AMPLAY.INF`, puis redémarrer.
 
 ## Compilation
 
-Chaîne `m68k-atari-mint-gcc` (Vincent Rivière) et gemlib : `make` à la racine du dépôt.
+Chaîne [`m68k-atari-mint-gcc`](http://vincent.riviere.free.fr/soft/m68k-atari-mint/) (Vincent Rivière, page en anglais) et [gemlib](https://github.com/freemint/gemlib) : `make` à la racine du dépôt.
 
 ## Crédits
 

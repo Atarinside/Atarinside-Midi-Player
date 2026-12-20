@@ -311,7 +311,7 @@ of `AMPLAY.INF`, then reboot.
 
 ## Building
 
-`m68k-atari-mint-gcc` toolchain (Vincent Rivière) and gemlib: `make` at the root of the repository.
+[`m68k-atari-mint-gcc` toolchain](http://vincent.riviere.free.fr/soft/m68k-atari-mint/) (Vincent Rivière) and [gemlib](https://github.com/freemint/gemlib): `make` at the root of the repository.
 
 ## Credits
 
