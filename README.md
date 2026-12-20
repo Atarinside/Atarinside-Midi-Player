@@ -7,6 +7,13 @@
 MIDI file player for stock Atari ST, STE, Mega STE, TT and Falcon, with a synthesizer plugged into the MIDI port:
 Roland MT-32, CM-32L, CM-64, [mt32-pi](https://github.com/dwhinham/mt32-pi), or any General MIDI synth.
 
+<p align="center">
+<img src="screenshots/main.png" width="49%" alt="Main window and instruments window">
+<img src="screenshots/karaoke.png" width="49%" alt="Full-screen karaoke">
+</p>
+<p align="center"><i>Main window with the instruments window, and full-screen karaoke with the channel meters
+(Atari TT, 640×480 in 16 colours, Hatari emulator; song: “À la claire fontaine”, traditional).</i></p>
+
 Music is played under interrupt: you can keep working while it plays, including with the accessory.
 
 Two versions, built from the same sources:

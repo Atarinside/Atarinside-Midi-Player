@@ -7,6 +7,13 @@
 Lecteur de fichiers MIDI pour Atari ST, STE, Mega STE, TT et Falcon d'origine, avec un synthétiseur branché
 sur le port MIDI : Roland MT-32, CM-32L, CM-64, [mt32-pi](https://github.com/dwhinham/mt32-pi), ou tout synthé General MIDI.
 
+<p align="center">
+<img src="screenshots/main.png" width="49%" alt="Fenêtre principale et fenêtre des instruments">
+<img src="screenshots/karaoke.png" width="49%" alt="Karaoké plein écran">
+</p>
+<p align="center"><i>Fenêtre principale avec la fenêtre des instruments, et karaoké plein écran avec le vumètre des canaux
+(Atari TT, 640×480 en 16 couleurs, émulateur Hatari ; chanson : « À la claire fontaine », traditionnel).</i></p>
+
 La musique est jouée sous interruption : on continue à travailler pendant la lecture, y compris avec l'accessoire.
 
 Deux versions, construites à partir des mêmes sources :
